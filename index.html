@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pro Kabaddi League</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    color: #20232a;
+    line-height: 1.55;
+}
+
+header {
+    background: #111827;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #ff9d00;
+    margin-bottom: 12px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 7px 10px;
+}
+
+nav a:hover {
+    color: #ff9d00;
+}
+
+.hero {
+    background: linear-gradient(120deg, #111827, #a52a2a);
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ff9d00;
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 22px;
+    border-radius: 6px;
+}
+
+section {
+    padding: 55px 18px;
+    text-align: center;
+}
+
+section h2 {
+    color: #a52a2a;
+    margin-bottom: 22px;
+    font-size: 30px;
+}
+
+.intro {
+    max-width: 850px;
+    margin: 0 auto 25px;
+}
+
+.team-container,
+.player-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+    text-align: left;
+}
+
+.team-card,
+.player-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 3px 12px #00000016;
+    border-bottom: 5px solid #ff9d00;
+}
+
+.team-card h3,
+.player-card h3 {
+    color: #a52a2a;
+    margin-bottom: 9px;
+}
+
+.team-card p,
+.player-card p {
+    margin: 5px 0;
+}
+
+details {
+    margin-top: 13px;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+
+summary {
+    cursor: pointer;
+    color: #a52a2a;
+    font-weight: bold;
+}
+
+details ul {
+    padding: 10px 0 0 20px;
+}
+
+details li {
+    margin: 5px 0;
+}
+
+#matches {
+    background: #e8eaee;
+}
+
+.match-card {
+    background: white;
+    max-width: 650px;
+    margin: 15px auto;
+    padding: 20px;
+    border-radius: 9px;
+    box-shadow: 0 3px 10px #0001;
+}
+
+.match-card h3 {
+    color: #a52a2a;
+}
+
+.player-card {
+    background: #111827;
+    color: white;
+}
+
+.player-card h3 {
+    color: #ffad22;
+}
+
+.player-card details {
+    border-color: #555;
+}
+
+.player-card summary {
+    color: #ffad22;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+    background: white;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #111827;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #eee;
+}
+
+#about {
+    background: white;
+}
+
+#about p {
+    max-width: 850px;
+    margin: auto;
+}
+
+.note {
+    font-size: 13px;
+    color: #555;
+    margin: 18px auto 0;
+    max-width: 900px;
+}
+
+footer {
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+footer h3 {
+    color: #ffad22;
+    margin-bottom: 8px;
+}
+
+@media(max-width: 600px) {
+    section {
+        padding: 40px 12px;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 2px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 6px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🏆 PRO KABADDI LEAGUE</h1>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#teams">TEAMS</a>
+        <a href="#matches">MATCHES</a>
+        <a href="#players">PLAYER HISTORIES</a>
+        <a href="#points">POINTS TABLE</a>
+        <a href="#about">ABOUT</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h2>WELCOME TO PRO KABADDI LEAGUE</h2>
+    <p>Feel the Power. Feel the Passion. Feel the Kabaddi!</p>
+    <a class="btn" href="#teams">EXPLORE TEAMS</a>
+</section>
+
+<section id="teams">
+
+<h2>🔥 ALL 12 PKL TEAMS</h2>
+
+<p class="intro">
+    Explore all 12 Pro Kabaddi teams. Click View Players
+    to see the squad and Team History to learn about each team.
+</p>
+
+<div class="team-container">
+
+<!-- BENGAL WARRIORZ -->
+
+<article class="team-card">
+<h3>Bengal Warriorz</h3>
+<p><b>Home:</b> Kolkata, West Bengal</p>
+<p><b>Joined:</b> Season 1 (2014)</p>
+<p><b>Titles:</b> 1</p>
+
+<details>
+<summary>View Players</summary>
+<ul>
+<li>Sushil Kambrekar</li>
+<li>Vishwas S</li>
+<li>Manprit</li>
+<li>Punit Kumar</li>
+<li>Rachit Kumar</li>
+<li>Jang Kun Lee</li>
+<li>Omid Khojasteh Mohammadshah</li>
+<li>Himanshu</li>
+<li>Devank</li>
+<li>Yash Malik</li>
+<li>Manjeet</li>
+<li>Deep Kumar</li>
+<li>Amandeep</li>
+<li>Ankit</li>
+<li>Sandeep</li>
+<li>Harander</li>
+<li>Parteek</li>
+<li>Mayur Jagannath Kadam</li>
+<li>Ashish</li>
+<li>Nitesh Kumar</li>
+<li>Moolchandra Singh</li>
+<li>Shivansh Thakur</li>
+</ul>
+</details>
+
+<details>
+<summary>Team History</summary>
+<ul>
+<li>One of the original eight PKL teams.</li>
+<li>Established in 2014.</li>
+<li>Won the Season 7 championship in 2019.</li>
+<li>Known as Bengal Warriors before rebranding to Bengal Warriorz.</li>
+</ul>
+</details>
+</article>
+
+<!-- BENGALURU BULLS -->
+
+<article class="team-card">
+<h3>Bengaluru Bulls</h3>
+<p><b>Home:</b> Bengaluru, Karnataka</p>
+<p><b>Joined:</b> Season 1 (2014)</p>
+<p><b>Titles:</b> 1</p>
+
+<details>
+<summary>View Players</summary>
+<ul>
+<li>Manjeet</li>
+<li>Pankaj</li>
+<li>Pirati Srisivatejesh</li>
+<li>Ganesha B. Hanamantagol</li>
+<li>Aashish Malik</li>
+<li>Shubham Bitake</li>
+<li>Mahipal</li>
+<li>Akash Santosh Shinde</li>
+<li>Lucky Kumar</li>
+<li>Deepak S</li>
+<li>Shubham Rahate</li>
+<li>Manish</li>
+<li>Satyappa Matti</li>
+<li>Ankush</li>
+<li>Sanjay</li>
+<li>Yogesh</li>
+<li>Chandranaik M</li>
+<li>Amit Singh Thakur</li>
+<li>Sahil Suhas Rane</li>
+<li>Sachin</li>
+<li>Ahmadreza Asgari</li>
+<li>Alireza Mirzaeian</li>
+<li>Dheeraj</li>
+</ul>
+</details>
+
+<details>
+<summary>Team History</summary>
+<ul>
+<li>One of the eight founding teams in 2014.</li>
+<li>Won their first PKL title in Season 6 (2018).</li>
+<li>Finished as runners-up in Season 2.</li>
+</ul>
+</details>
+</article>
+
+<!-- DABANG DELHI -->
+
+<article class="team-card">
+<h3>Dabang Delhi K.C.</h3>
+<p><b>Home:</b> Delhi</p>
+<p><b>Joined:</b> Season 1 (2014)</p>
+<p><b>Titles:</b> 2</p>
+
+<details>
+<summary>View Players</summary>
+<ul>
+<li>Mohit</li>
+<li>Anil Gurjar</li>
+<li>Vijay</li>
+<li>Ajinkya Ashok Pawar</li>
+<li>Akshit</li>
+<li>Neeraj Narwal</li>
+<li>Ashu Malik</li>
+<li>Sandeep</li>
+<li>Anurag</li>
+<li>Raman Singh</li>
+<li>Saurabh Nandal</li>
+<li>Gaurav Chhillar</li>
+<li>Surjeet Singh</li>
+<li>Amirhossein Bastami</li>
+<li>Fazel Atrachali</li>
+<li>Amit</li>
+<li>Ashish Kumar</li>
+<li>Naveen</li>
+<li>Arkam Shaikh</li>
+</ul>
+</details>
+
+<details>
+<summary>Team History</summary>
+<ul>
+<li>One of the original eight teams.</li>
+<li>Won their first championship in Season 8 (2021–22).</li>
+<li>Won their second championship in Season 12 (2025).</li>
+</ul>
+</details>
+</article>
+
+<!-- GUJARAT GIANTS -->
+
+<article class="team-card">
+<h3>Gujarat Giants</h3>
+<p><b>Home:</b> Ahmedabad, Gujarat</p>
+<p><b>Joined:</b> Season 5 (2017)</p>
+<p><b>Titles:</b> 0</p>
+
+<details>
+<summary>View Players</summary>
+<ul>
+<li>Rakesh</li>
+<li>Parteek Dahiya</li>
+<li>Himanshu Singh</li>
+<li>Himanshu</li>
+<li>Shridhar Ananda Kadam</li>
+<li>Ankit</li>
+<li>K Harish</li>
+<li>Ajith V Kumar</li>
+<li>Amit</li>
+<li>Sumit</li>
+<li>Rohit Kumar</li>
+<li>Milad Jabbari</li>
+<li>Lucky Sharma</li>
+<li>Shubham Kumar</li>
+<li>Himanshu Yadav</li>
+<li>Visvanth V</li>
+<li>Nitin Panwar</li>
+<li>Mohammadreza Shadloui Chiyaneh</li>
+</ul>
+</details>
+
+<details>
+<summary>Team History</summary>
+<ul>
+<li>Joined the league in Season 5 (2017).</li>
+<li>Reached the final in Seasons 5 and 6.</li>
+<li>Previously competed as Gujarat Fortune Giants.</li>
+</ul>
+</details>
+</article>
+
+<!-- HARYANA STEELERS -->
+
+<article class="team-card">
+<h3>Haryana Steelers</h3>
+<p><b>Home:</b> Haryana</p>
+<p><b>Joined:</b> Season 5 (2017)</p>
+<p><b>Titles:</b> 1</p>
+
+<details>
+<summary>View Players</summary>
+<ul>
+<li>Vikas Ramadas Jadhav</li>
+<li>Vinay</li>
+<li>Shivam Anil Patare</li>
+<li>Jaya Soorya NS</li>
+<li>Vishal S. Tate</li>
+<li>Mayank Saini</li>
+<li>Ghanshyam Roka Magar</li>
+<li>Shahan Sha Mohammed</li>
+<li>Naveen Kumar</li>
+<li>Jaideep</li>
+<li>Manikandan N</li>
+<li>Rahul Sethpal</li>
+<li>Ankit</li>
+<li>Sachin</li>
+<li>Ritik</li>
+<li>Hardeep</li>
+<li>Rahul</li>
+<li>Zubair</li>
+<li>Sahil</li>
+<li>Ashish</li>
+</ul>
+</details>
+
+<details>
+<summary>Team History</summary>
+<ul>
+<li>Joined PKL in Season 5 (2017).</li>
+<li>Reached their first final in Season 10.</li>
+<li>Won their maiden championship in Season 11 (2024).</li>
+</ul>
+</details>
+</article>
+
+<!-- JAIPUR PINK PANTHERS -->
+
+<article class="team-card">
+<h3>Jaipur Pink Panthers</h3>
+<p><b>Home:</b> Jaipur, Rajasthan</p>
+<p><b>Joined:</b> Season 1 (2014)</p>
+<p><b>Titles:</b> 2</p>
+
+<details>
+<summary>View Players</summary>
+<ul>
+<li>Sombir</li>
+<li>Ritik Sharma</li>
+<li>Sahil</li>
+<li>Vinay</li>
+<li>Meetu</li>
+<li>Ali Samadi Choubtarash</li>
+<li>Manjeet</li>
+<li>Uday Parte</li>
+<li>Nitin Kumar Dhankhar</li>
+<li>Abhishek KS</li>
+<li>Ronak Singh</li>
+<li>Nitin Kumar</li>
+<li>Reza Mirbagheri</li>
+<li>Deepanshu</li>
+<li>Aryan</li>
+<li>Sahil Deshwal</li>
+<li>Mohit</li>
+<li>Aashish Kumar</li>
+<li>Nitin Rawal</li>
+</ul>
+</details>
+
+<details>
+<summary>Team History</summary>
+<ul>
+<li>One of the eight founding franchises.</li>
+<li>Won the inaugural PKL championship in Season 1 (2014).</li>
+<li>Won their second title in Season 9 (2022).</li>
+</ul>
+</details>
+</article>
+
+<!-- PATNA PIRATES -->
+
+<article class="team-card">
+<h3>Patna Pirates</h3>
+<p><b>Home:</b> Patna, Bihar</p>
+<p><b>Joined:</b> Season 1 (2014)</p>
+<p><b>Titles:</b> 3</p>
+
+<details>
+<summary>View Players</summary>
+<ul>
+<li>Ayan</li>
+<li>Deepak</li>
+<li>Sahil Patil</li>
+<li>Sudhakar M</li>
+<li>Milan</li>
+<li>Ankit Jaglan</li>
+<li>Mandeep</li>
+<li>Maninder Singh</li>
+<li>Hamid Mirzaei Nader</li>
+<li>Navdeep</li>
+<li>Thiyagarajan Yuvaraj</li>
+<li>Saurabh</li>
+<li>Prianshu</li>
+<li>Sombir</li>
+<li>Balasaheb Shahaji Jadhav</li>
+<li>Amin Ghorbani</li>
+<li>Sanket Sawant</li>
+<li>Deepak Rajender Singh</li>
+</ul>
+</details>
+
+<details>
+<summary>Team History</summary>
+<ul>
+<li>One of the original eight teams.</li>
+<li>Won three consecutive titles in Seasons 3, 4 and 5.</li>
+<li>First team to win three PKL championships.</li>
+</ul>
+</details>
+</article>
+
+<!-- PUNERI PALTAN -->
+
+<article class="team-card">
+<h3>Puneri Paltan</h3>
+<p><b>Home:</b> Pune, Maharashtra</p>
+<p><b>Joined:</b> Season 1 (2014)</p>
+<p><b>Titles:</b> 1</p>
+
+<details>
+<summary>View Players</summary>
+<ul>
+<li>Mohit Goyat</li>
+<li>Aditya Tushar Shinde</li>
+<li>Pankaj Mohite</li>
+<li>Abhishek Tukaram Gunge</li>
+<li>Stuwart Singh</li>
+<li>Mohammad Esmaeil Nabibaksh</li>
+<li>Milad Mohajer</li>
+<li>Sachin</li>
+<li>Gaurav Khatri</li>
+<li>Abinesh Nadarajan</li>
+<li>Dadaso Shivaji Pujari</li>
+<li>Sanjay Enania</li>
+<li>Rakesh</li>
+<li>Vaibhav S. Rabade</li>
+<li>Rohan Ashok Tupare</li>
+<li>Vishal Bhardwaj</li>
+<li>Mohd. Amaan</li>
+<li>Aslam Mustafa Inamdar</li>
+<li>Gurdeep</li>
+</ul>
+</details>
+
+<details>
+<summary>Team History</summary>
+<ul>
+<li>One of the original eight PKL franchises.</li>
+<li>Won their first championship in Season 10 (2023–24).</li>
+<li>Finished as runners-up in Season 9.</li>
+</ul>
+</details>
+</article>
+
+<!-- TAMIL THALAIVAS -->
+
+<article class="team-card">
+<h3>Tamil Thalaivas</h3>
+<p><b>Home:</b> Chennai, Tamil Nadu</p>
+<p><b>Joined:</b> Season 5 (2017)</p>
+<p><b>Titles:</b> 0</p>
+
+<details>
+<summary>View Players</summary>
+<ul>
+<li>Narender</li>
+<li>Dhiraj Ravindra Bailmare</li>
+<li>Vishal Chahal</li>
+<li>Yogesh Yadav</li>
+<li>Abhiraj Manoj Pawar</li>
+<li>Rohit Kumar Beniwal</li>
+<li>Arjun Deshwal</li>
+<li>Himanshu</li>
+<li>Sagar</li>
+<li>Aashish</li>
+<li>Anuj Kaluram Gawade</li>
+<li>Nitesh Kumar</li>
+<li>Ronak</li>
+<li>Tarun</li>
+<li>Mohit</li>
+<li>Alireza Khalili</li>
+<li>Moein Safaghi</li>
+<li>Suresh Jadhav</li>
+<li>Pawan Kumar Sehrawat</li>
+</ul>
+</details>
+
+<details>
+<summary>Team History</summary>
+<ul>
+<li>Joined the league in Season 5 (2017).</li>
+<li>Represent Tamil Nadu and play home matches in Chennai.</li>
+<li>Have yet to win a PKL championship.</li>
+</ul>
+</details>
+</article>
+
+<!-- TELUGU TITANS -->
+
+<article class="team-card">
+<h3>Telugu Titans</h3>
+<p><b>Home:</b> Hyderabad, Telangana</p>
+<p><b>Joined:</b> Season 1 (2014)</p>
+<p><b>Titles:</b> 0</p>
+
+<details>
+<summary>View Players</summary>
+<ul>
+<li>Chetan Sahu</li>
+<li>Nitin</li>
+<li>Rohit</li>
+<li>Praful Sudam Zaware</li>
+<li>Jai Bhagwan</li>
+<li>Manjeet</li>
+<li>Ashish Narwal</li>
+<li>Ajit Pandurang Pawar</li>
+<li>Sagar</li>
+<li>Ankit</li>
+<li>Avi Duhan</li>
+<li>Bantu</li>
+<li>Rahul Dagar</li>
+<li>Aman</li>
+<li>Amirhossein Ejlali</li>
+<li>Shubham Shinde</li>
+<li>Shankar Bhimraj Gadai</li>
+<li>Ganesh Parki</li>
+<li>Vijay Malik</li>
+<li>Bharat Hooda</li>
+</ul>
+</details>
+
+<details>
+<summary>Team History</summary>
+<ul>
+<li>One of the eight founding teams in 2014.</li>
+<li>Represent the Telugu-speaking regions of India.</li>
+<li>Have reached the final but are yet to win the championship.</li>
+</ul>
+</details>
+</article>
+
+<!-- U MUMBA -->
+
+<article class="team-card">
+<h3>U Mumba</h3>
+<p><b>Home:</b> Mumbai, Maharashtra</p>
+<p><b>Joined:</b> Season 1 (2014)</p>
+<p><b>Titles:</b> 1</p>
+
+<details>
+<summary>View Players</summary>
+<ul>
+<li>Ajit Chouhan</li>
+<li>Satish Kannan</li>
+<li>Mukeshkannan S</li>
+<li>Abhimanyu Raghuvanshi</li>
+<li>Sandeep Kumar</li>
+<li>Sunil Kumar</li>
+<li>Deepak Kundu</li>
+<li>Lokesh Ghosliya</li>
+<li>Sunny</li>
+<li>Mukilan Shanmugam</li>
+<li>Ravi</li>
+<li>Rinku</li>
+<li>Parvesh Bhainswal</li>
+<li>Rohit</li>
+<li>Amirmohammad Zafardanesh</li>
+<li>Amarjeet</li>
+<li>Mohammad Ghorbani</li>
+<li>Aanil Mohan</li>
+</ul>
+</details>
+
+<details>
+<summary>Team History</summary>
+<ul>
+<li>One of the original eight franchises.</li>
+<li>Won the Season 2 championship in 2015.</li>
+<li>Reached the finals in Seasons 1, 2 and 3.</li>
+</ul>
+</details>
+</article>
+
+<!-- UP YODDHAS -->
+
+<article class="team-card">
+<h3>UP Yoddhas</h3>
+<p><b>Home:</b> Uttar Pradesh</p>
+<p><b>Joined:</b> Season 5 (2017)</p>
+<p><b>Titles:</b> 0</p>
+
+<details>
+<summary>View Players</summary>
+<ul>
+<li>Bhavani Rajput</li>
+<li>Surender Gill</li>
+<li>Keshav Kumar</li>
+<li>Gagana Gowda HR</li>
+<li>Shivam Chaudhary</li>
+<li>Jatin</li>
+<li>Pranay Vinay Rane</li>
+<li>Dong Geon Lee</li>
+<li>Guman Singh</li>
+<li>Ashu Singh</li>
+<li>Jayesh Vikas Mahajan</li>
+<li>Gangaram</li>
+<li>Sachin</li>
+<li>Sahul Kumar</li>
+<li>Sumit</li>
+<li>Hitesh</li>
+<li>Ronak</li>
+<li>Mahender Singh</li>
+<li>Mohammadreza Kaboudrahangi</li>
+</ul>
+</details>
+
+<details>
+<summary>Team History</summary>
+<ul>
+<li>Joined PKL in Season 5 (2017).</li>
+<li>Represent Uttar Pradesh.</li>
+<li>Have reached the playoffs but are yet to win a PKL title.</li>
+</ul>
+</details>
+</article>
+
+</div>
+
+<p class="note">
+Player lists refer to the Season 12 (2025) squads and may differ
+from current or future season rosters.
+</p>
+</section>
+
+<!-- MATCHES -->
+
+<section id="matches">
+<h2>📅 MATCHES</h2>
+
+<div class="match-card">
+<h3>Match Schedule</h3>
+<p>Upcoming fixtures: To be updated when the next official schedule is announced.</p>
+</div>
+</section>
+
+<!-- PLAYER HISTORIES -->
+
+<section id="players">
+<h2>⭐ FEATURED PLAYER CAREER HISTORIES</h2>
+
+<p class="intro">
+Explore selected players and their PKL career histories.
+</p>
+
+<div class="player-container">
+
+<article class="player-card">
+<h3>Pardeep Narwal</h3>
+<p><b>Position:</b> Raider</p>
+<details>
+<summary>View Player History</summary>
+<ul>
+<li>Season 2: Bengaluru Bulls</li>
+<li>Seasons 3–7: Patna Pirates</li>
+<li>Seasons 8–10: UP Yoddhas</li>
+<li>Season 11: Bengaluru Bulls</li>
+</ul>
+</details>
+</article>
+
+<article class="player-card">
+<h3>Arjun Deshwal</h3>
+<p><b>Position:</b> Raider</p>
+<details>
+<summary>View Player History</summary>
+<ul>
+<li>Seasons 6–7: U Mumba</li>
+<li>Seasons 8–11: Jaipur Pink Panthers</li>
+<li>Season 12: Tamil Thalaivas</li>
+</ul>
+</details>
+</article>
+
+<article class="player-card">
+<h3>Fazel Atrachali</h3>
+<p><b>Position:</b> Defender</p>
+<details>
+<summary>View Player History</summary>
+<ul>
+<li>Seasons 2–3: U Mumba</li>
+<li>Season 4: Patna Pirates</li>
+<li>Seasons 5–6: Gujarat Giants</li>
+<li>Seasons 7–8: U Mumba</li>
+<li>Season 9: Puneri Paltan</li>
+<li>Season 10: Gujarat Giants</li>
+<li>Season 11: Bengal Warriorz</li>
+<li>Season 12: Dabang Delhi K.C.</li>
+</ul>
+</details>
+</article>
+
+<article class="player-card">
+<h3>Maninder Singh</h3>
+<p><b>Position:</b> Raider</p>
+<details>
+<summary>View Pl
